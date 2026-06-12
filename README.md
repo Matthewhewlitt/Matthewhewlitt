@@ -56,7 +56,3 @@ Relevant coursework: Operating Systems, Data Structures & Algorithms, Computer A
 ![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-## GitHub Stats
-
-![Matthew's GitHub stats](https://github-readme-stats.vercel.app/api?username=Matthewhewlitt&show_icons=true&theme=default&hide_border=true)
