@@ -5,7 +5,8 @@ Full-Stack Developer & Digital Growth Consultant — Computer Science and Applie
 I build full-stack web apps and data tools, and consult on digital growth for small businesses. Always looking to learn something new or take on a new challenge.
 
 - Portfolio: [personal-portfolio-matthewhewlitts-projects.vercel.app](https://personal-portfolio-matthewhewlitts-projects.vercel.app)
-- Email: [matthew.hewlitt@queensu.ca](mailto:matthew.hewlitt@queensu.ca)
+- Email: [matthew.hewlitt@queensu.ca](mailto:matthew.hewlitt@queensu.ca) · [mjhewlitt@gmail.com](mailto:mjhewlitt@gmail.com)
+- Phone: (647) 403-4322
 - LinkedIn: [linkedin.com/in/matthew-hewlitt](https://www.linkedin.com/in/matthew-hewlitt)
 
 ## Education
@@ -31,6 +32,7 @@ Relevant coursework: Operating Systems, Data Structures & Algorithms, Computer A
 | Project | Description | Links |
 |---|---|---|
 | **TradeGuard** | Behavioural bias detection engine for retail traders — ingests trading data and flags overtrading, loss aversion, and revenge trading patterns. Built for the National Bank of Canada Bias Detector Challenge at QHacks 2026. | [Code](https://github.com/Matthewhewlitt/NBC-Bias-Detector---QHacks-2026) |
+| **nodebility** | City-scale road safety analytics platform (Next.js, FastAPI, PostgreSQL) that turns unstructured near-collision reports into infrastructure insights for municipal administrators, with Backboard.io as a stateful AI memory layer. Built with [Jason Chen](https://github.com/jasonchencode). | [Code](https://github.com/jasonchencode/backboard.io) |
 | **Owen Osteo** | Website for Dynamic Recovery And Restoration, an osteopathic therapy practice. | [Live](https://owen-osteo.vercel.app) · [Code](https://github.com/Matthewhewlitt/owen-osteo) |
 | **Help is Here** | Responsive 4-page site for a Collingwood transportation business, built with React 18, TypeScript, Tailwind CSS, and React Router v6. | [Code](https://github.com/Matthewhewlitt/help-is-here) |
 | **Gabriele Photography** | Landing page for a boutique camera shop & print studio in Collingwood, est. 1989. | [Code](https://github.com/Matthewhewlitt/gabriele-photography) |
