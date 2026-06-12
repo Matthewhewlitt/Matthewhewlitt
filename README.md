@@ -1,6 +1,6 @@
 # Hi, I'm Matthew Hewlitt
 
-Full-Stack Developer & Digital Growth Consultant — Computer Science and Applied Economics student at Queen's University.
+Full-Stack Developer & Digital Growth Consultant - Computer Science and Applied Economics student at Queen's University.
 
 I build full-stack web apps and data tools, and consult on digital growth for small businesses. Always looking to learn something new or take on a new challenge.
 
@@ -60,4 +60,3 @@ Relevant coursework: Operating Systems, Data Structures & Algorithms, Computer A
 ## GitHub Stats
 
 ![Matthew's GitHub stats](https://github-readme-stats.vercel.app/api?username=Matthewhewlitt&show_icons=true&theme=default&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Matthewhewlitt&layout=compact&hide_border=true)
