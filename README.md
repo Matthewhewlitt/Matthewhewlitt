@@ -25,7 +25,7 @@ Relevant coursework: Operating Systems, Data Structures & Algorithms, Computer A
 
 ## Experience
 
-**Freelance Website Developer & Digital Growth Consultant** — *Help is Here! & Mother Nature's Cupboard*, Collingwood, ON (Mar 2026 – Present)
+**Freelance Website Developer & Digital Growth Consultant** — *Help is Here*, Collingwood, ON (Mar 2026 – Present)
 - Designed and built responsive websites for local businesses using React, TypeScript, Tailwind CSS, and Vite
 - Built out custom digital growth strategies covering SEO, Google Business Profile, Google Maps, paid advertising, and social media
 
